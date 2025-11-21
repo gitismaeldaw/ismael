@@ -1,0 +1,87 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background-color: #FFE8DB;
+    color: #000000;
+}
+header{
+    background-color: #5682B1;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1{
+    color: #000;
+}
+
+nav ul{
+    list-style: none;   /*para que cada elemento de la lista no tenga numeracion ni simbolos*/
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 10px 0;
+}
+
+nav a{
+    color: #FFE8DB;
+    text-decoration: none;   /*para quitar el subrayado de los enlaces*/
+    font-weight: bold;
+}
+
+nav a:hover{
+    color: #739EC9;
+}
+main h1{
+    padding-top: 30px;
+    color: black;
+    text-align: center;
+}
+.lugares{
+    display: flex;
+    justify-content: center;
+    margin-right: 20px;
+    padding: 30px 20px;
+}
+
+.lugar{
+    margin-left: 15px;
+    width: 450px;
+    text-align: center;
+    padding: 10px;
+    border-radius: 8px; /*para hacer los bordes redondos de todos los lugares*/
+    background-color: #FFE8DB;
+}
+.lugar:nth-child(even){
+        border: 5px solid #5682B1; /*para hacer el borde del lugar del medio diferente(un poco mas clarito)*/ 
+}
+.lugar:nth-child(odd){
+        border: 5px solid #739EC9; 
+}
+
+.lugar img{
+    width: 100%;
+    border-radius: 5px; /*para hacer el borde de las fotos redondo*/
+}
+
+.lugar h3{
+    margin: 10px 0 5px 0;
+    color: #5682B1;
+}
+
+.lugar p{
+    font-size: 18px;
+    color: black;
+}
+
+footer{
+    background-color: #5682B1;
+    text-align: center;
+    padding: 15px;
+    color: #FFE8DB;
+    margin-top: 20px;
+}
